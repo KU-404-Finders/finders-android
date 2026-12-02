@@ -1,6 +1,6 @@
 # iOS–Android UI/UX 전수 비교 (2026-11-28)
 
-기준: iOS `main` `665ff149e2f2c63beb4478b004eec7796043c5b0` (SwiftUI 소스). Android: `feature/ios-parity-stability` `f1a331f` + 이번 미커밋 변경.
+기준: iOS `main` `665ff149e2f2c63beb4478b004eec7796043c5b0` (SwiftUI 소스). Android: `feature/ios-parity-stability` `f1a331f`와 그 후속 변경. 이 변경은 PR #18로 `develop`(`31e3bdb`)에 병합됐다. 검증 결과는 [TESTING.md](TESTING.md)에 있다.
 Windows 환경이라 iOS 시뮬레이터는 실행하지 못했다. iOS는 소스 기준으로만 비교했고, 기기 간 시각 비교는 하지 않았다.
 
 비교 방법: 각 iOS View의 레이아웃·색·글꼴·문구를 Android Compose 구현과 대조했다. 문구는 스크립트로 iOS 문자열 중 Android에 없는 것을 추출해 확인했다. Android 시각 확인은 API 37 `phone_360_800` 에뮬레이터에서 `UiParityCaptureTest`로 렌더링한 화면에 한정한다.

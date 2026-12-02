@@ -202,7 +202,7 @@ class LoginViewModel(
         withdrawalJob = viewModelScope.launch(start = CoroutineStart.LAZY) {
             try {
                 if (!owns(operation)) return@launch
-                // PR #12: the server withdrawal transaction owns push-device cleanup.
+                // The server withdrawal transaction owns push-device cleanup.
                 // Keep logout's separate bounded cleanup; do not pre-delete devices here.
                 val authorization = if (operation.suspended != null) operation.authorization else {
                     val latest = TokenManager.credentials()

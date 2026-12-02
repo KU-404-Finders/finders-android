@@ -30,7 +30,7 @@ import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 
-/** PR #18 second CodeRabbit round: paging retry, post retry, selection semantics, large fonts. */
+/** Admin paging and post-list retry, tab selection semantics, and dialog layout with large fonts. */
 @RunWith(AndroidJUnit4::class)
 class ReviewRound2UiTest {
     @get:Rule val compose = createAndroidComposeRule<ComponentActivity>()
