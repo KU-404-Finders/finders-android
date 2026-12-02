@@ -17,7 +17,7 @@ import org.junit.Test
 import org.mockito.Mockito.mock
 import retrofit2.Response
 
-/** PR #18 third review: a similarity draft is only reset by the save that started from it. */
+/** A similarity draft is only reset by the save that started from it. */
 class NotificationSimilarityDraftTest : StabilityFixture() {
     private val saved = NotificationSettingsData(true, true, true, 0.5)
     private val patches = mutableListOf<NotificationSettingsPatch>()
